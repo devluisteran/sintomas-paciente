@@ -1,0 +1,2 @@
+# sintomas-paciente
+Reto técnico
